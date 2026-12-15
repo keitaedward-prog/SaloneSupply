@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SaloneSupply – Smart B2B Sourcing</title>
+  <meta name="description" content="SaloneSupply: inter-regional B2B marketplace and procurement decision-support system for SMEs in Sierra Leone. Frontend prototype.">
+  <link rel="icon" href="images/brand/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Every page of the app is drawn inside this box by the JavaScript files below -->
+  <div id="app"></div>
+
+  <noscript><p style="padding:40px;font-family:sans-serif">Please turn on JavaScript in your browser to view SaloneSupply.</p></noscript>
+
+  <!-- The order of these files matters – please don't change it -->
+  <script src="js/data.js"></script>      <!-- 1. Demo data: suppliers, products, prices -->
+  <script src="js/ml-scores.js"></script> <!-- 1b. ML supplier reliability scores (made by ml/train_reliability_model.py) -->
+  <script src="js/core.js"></script>      <!-- 2. Engine: memory, helpers, router, Smart Score -->
+  <script src="js/public.js"></script>    <!-- 3. Landing page, login, register, demo switcher -->
+  <script src="js/customer.js"></script>  <!-- 4. Customer (SME buyer) pages -->
+  <script src="js/vendor.js"></script>    <!-- 5. Vendor (supplier) pages -->
+  <script src="js/admin.js"></script>     <!-- 6. Administrator pages -->
+  <script>WM.render();</script>
+</body>
+</html>

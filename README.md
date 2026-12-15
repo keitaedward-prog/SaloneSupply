@@ -23,7 +23,7 @@ order from a supplier will arrive by the promised date, for the buyer's region.
 ```
 ml/
   train_reliability_model.py   # data prep, leakage-safe features, 3 models + baseline, charts, export
-  data/                        # Olist public marketplace dataset (CSV)
+  data/                        # Olist public marketplace dataset (CSV, gzip-compressed .csv.gz)
   outputs/                     # metrics, charts, best_model.joblib, summary.json
 web/
   index.html, css/, js/        # SaloneSupply front end (vanilla JavaScript)

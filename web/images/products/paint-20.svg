@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="paint-20">
+<defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#f9dcc4"/><stop offset="1" stop-color="#f5c59c"/></radialGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<circle cx="330" cy="50" r="70" fill="#ffffff" opacity=".18"/><circle cx="60" cy="270" r="90" fill="#ffffff" opacity=".12"/>
+<ellipse cx="200" cy="262" rx="120" ry="14" fill="#000" opacity=".12"/>
+<path d="M120 100 L280 100 L266 252 Q264 260 254 260 L146 260 Q136 260 134 252Z" fill="#ffffff"/>
+<path d="M120 100 L200 100 L200 260 L146 260 Q136 260 134 252Z" fill="#fff" opacity=".15"/>
+<ellipse cx="200" cy="100" rx="80" ry="16" fill="#cccccc"/>
+<path d="M124 106 Q200 30 276 106" stroke="#555" stroke-width="5" fill="none"/>
+<path d="M150 210 q12 -20 24 0 t24 0 t24 0 t24 0" stroke="#f57c1f" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M150 228 q12 -20 24 0 t24 0 t24 0 t24 0" stroke="#7b3fbf" stroke-width="10" fill="none" stroke-linecap="round"/>
+<rect x="138.0" y="133.0" width="124" height="50" rx="8" fill="#3b1d5e"/><text x="200" y="156" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800" fill="#fff" text-anchor="middle">PAINT</text><text x="200" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" opacity=".9" text-anchor="middle">Emulsion · 20L</text>
+</svg>

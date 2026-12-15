@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="vegoil-20">
+<defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#f9dcb4"/><stop offset="1" stop-color="#f6c683"/></radialGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<circle cx="330" cy="50" r="70" fill="#ffffff" opacity=".18"/><circle cx="60" cy="270" r="90" fill="#ffffff" opacity=".12"/>
+<ellipse cx="200" cy="262" rx="120" ry="14" fill="#000" opacity=".12"/>
+<path d="M120 100 L250 100 Q272 100 276 122 L282 236 Q282 256 262 256 L132 256 Q112 256 112 236 L114 122 Q116 100 120 100Z" fill="#e0e7ef"/>
+<path d="M120 100 L180 100 L180 256 L132 256 Q112 256 112 236 L114 122 Q116 100 120 100Z" fill="#fff" opacity=".12"/>
+<rect x="150" y="70" width="70" height="34" rx="10" fill="none" stroke="#a8adb3" stroke-width="12"/>
+<rect x="236" y="70" width="30" height="34" rx="6" fill="#9ca1a7"/>
+<rect x="240" y="60" width="22" height="14" rx="3" fill="#333"/>
+<rect x="124" y="190" width="146" height="58" rx="6" fill="#f9c74f" opacity=".85"/>
+<rect x="136.0" y="124.0" width="120" height="52" rx="8" fill="#3b1d5e"/><text x="196" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800" fill="#fff" text-anchor="middle">VEG OIL</text><text x="196" y="166" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" opacity=".9" text-anchor="middle">20 Litres</text>
+</svg>

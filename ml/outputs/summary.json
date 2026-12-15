@@ -1,0 +1,61 @@
+{
+ "raw_counts": {
+  "orders": 99441,
+  "order_items": 112650,
+  "reviews": 100000,
+  "sellers": 3095
+ },
+ "usable_orders": 95152,
+ "train_orders": 63556,
+ "test_orders": 31596,
+ "sellers_used": 2947,
+ "on_time_rate": 0.918,
+ "train_on_time_rate": 0.908,
+ "test_on_time_rate": 0.939,
+ "good_review_rate": 0.791,
+ "split_date": "2018-04-01",
+ "global_prior": {
+  "on_time": 0.908,
+  "review": 4.097,
+  "lead": 13.873
+ },
+ "best_model": "Logistic Regression",
+ "feature_importance": {
+  "Average lead time (days)": -0.0058,
+  "Average review score": -0.0014,
+  "On-time delivery rate": -0.0014,
+  "Order history (log count)": 0.0003,
+  "Items in order": 0.0035,
+  "Same region as buyer": 0.005,
+  "Freight share of order cost": 0.0179,
+  "Order value (log)": 0.0302,
+  "Late share, last 10 orders": 0.041,
+  "Promised delivery window (days)": 0.1548
+ },
+ "confusion_matrix": [
+  [
+   1273,
+   659
+  ],
+  [
+   12365,
+   17299
+  ]
+ ],
+ "brier_best": 0.245,
+ "supplier_scores_freetown": {
+  "s1": 55.0,
+  "s2": 50.7,
+  "s3": 47.3,
+  "s4": 75.5,
+  "s5": 53.8,
+  "s6": 45.5,
+  "s7": 45.8,
+  "s8": 75.1,
+  "s9": 43.4,
+  "s10": 49.6,
+  "s11": 41.7,
+  "s12": 72.9
+ },
+ "runtime_s": 21.7
+}
